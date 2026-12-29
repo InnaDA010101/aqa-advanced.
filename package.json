@@ -1,0 +1,24 @@
+{
+  "name": "aqa-advanced",
+  "version": "1.0.0",
+  "description": "AQA Advanced homework",
+  "homepage": "https://github.com/InnaDA010101/aqa-advanced.#readme",
+  "bugs": {
+    "url": "https://github.com/InnaDA010101/aqa-advanced./issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InnaDA010101/aqa-advanced..git"
+  },
+  "license": "ISC",
+  "author": "Inna M",
+  "type": "module",
+  "main": "nodeBasics/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node nodeBasics/index.js"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
+  }
+}
